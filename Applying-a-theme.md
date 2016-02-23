@@ -1,4 +1,3 @@
-# Applying a theme !
 You can now configure appearances settings. For that, click the menu `Preferences > Appearance`. Please note that for the moment, you cannot save your preferences, you will have to reconfigure all what you have done in that window to get your theme from your precedent session.
 
 ## Choosing a default theme
