@@ -4,6 +4,8 @@ You can now configure appearances settings. For that, click the menu `Preference
 The first section of the window has one box. With this one you can configure what predefined theme you want to use. 2 choices are available:
 * `Default EzNote`: Simple theme made of gray and white.
 * `Aquamarine`: Cyan toolbar and gray editor !
+* `Cool Metal`: Gray and black UI
+* `High Contrast` Black and white UI for better lisibility
 
 ## Building your own theme
 Work in progress function. In a future update, you will be able to define all your components with various colors.
